@@ -2,6 +2,8 @@
 
 Sitio bilingüe de Nexo Digital Partners para explicar cómo se adapta un cuestionario o una escala a otra lengua o contexto sin limitarse a traducir palabra por palabra. Pensado para equipos de investigación y organizaciones que necesitan documentar cada decisión lingüística y metodológica.
 
+[**Sitio en español →**](https://nexodipa.github.io/nexo-digital-partners/servicios/adaptacion-transcultural/) · [**English site →**](https://nexodipa.github.io/nexo-digital-partners/servicios/adaptacion-transcultural/index.en.html)
+
 [Código de la página en español](./index.html) · [English page source](./index.en.html) · [Cómo abrir las páginas](#cómo-revisarlo)
 
 ## Qué describe
